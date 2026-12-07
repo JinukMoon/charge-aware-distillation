@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the article below."
-title: "Charge-aware distillation of machine-learning interatomic potentials for fast and interpretable large-scale simulations"
+title: "Distilling per-atom charges from foundation potentials for fast, charge-resolved large-scale simulations"
 authors:
   - family-names: Moon
     given-names: Jinuk
@@ -23,7 +23,7 @@ keywords:
   - LAMMPS
 preferred-citation:
   type: article
-  title: "Charge-aware distillation of machine-learning interatomic potentials for fast and interpretable large-scale simulations"
+  title: "Distilling per-atom charges from foundation potentials for fast, charge-resolved large-scale simulations"
   authors:
     - family-names: Moon
       given-names: Jinuk

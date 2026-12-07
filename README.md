@@ -98,8 +98,7 @@ tests/           unit tests
 
 If you use this code, please cite:
 
-J. Moon and J. W. Han, *Charge-aware distillation of machine-learning interatomic potentials for fast and
-interpretable large-scale simulations* (submitted). See `CITATION.cff`.
+J. Moon and J. W. Han, *Distilling per-atom charges from foundation potentials for fast, charge-resolved large-scale simulations* (submitted). See `CITATION.cff`.
 
 ## License
 
