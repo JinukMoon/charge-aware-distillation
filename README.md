@@ -98,7 +98,7 @@ tests/           unit tests
 
 If you use this code, please cite:
 
-J. Moon and J. W. Han, *Charge-aware distillation of machine-learning foundation potentials for large-scale simulations* (submitted). See `CITATION.cff`.
+J. Moon and J. W. Han, *Charge-aware distillation of machine-learning interatomic potentials for large-scale simulations* (submitted). See `CITATION.cff`.
 
 ## License
 
