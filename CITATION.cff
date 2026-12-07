@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the article below."
-title: "Charge-aware distillation of machine-learning interatomic potentials for large-scale simulations"
+title: "Charge-aware distillation of machine learning interatomic potentials for large-scale simulations"
 authors:
   - family-names: Moon
     given-names: Jinuk
@@ -16,14 +16,14 @@ version: 0.1.0
 license: MIT
 repository-code: "https://github.com/JinukMoon/charge-aware-distillation"
 keywords:
-  - machine-learning interatomic potential
+  - machine learning interatomic potential
   - knowledge distillation
   - atomic charge
   - molecular dynamics
   - LAMMPS
 preferred-citation:
   type: article
-  title: "Charge-aware distillation of machine-learning interatomic potentials for large-scale simulations"
+  title: "Charge-aware distillation of machine learning interatomic potentials for large-scale simulations"
   authors:
     - family-names: Moon
       given-names: Jinuk
