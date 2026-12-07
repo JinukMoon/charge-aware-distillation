@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# caches / artifacts
+*.pt
+*.bin
+!lammps/reference*.bin
+*.cache.pt
+*.stats.json
+*.extxyz
+*.xyz
+!examples/**/*.xyz
+/runs/
+/outputs/
+wandb/
+
+# data (keep out of git; regenerate via the pipeline)
+/data/
+/datasets/
+
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# local tool state, backups and test build outputs (not part of the package)
+.omc/
+*.pre_*
+lammps/test_core
+lammps/smoke_*/

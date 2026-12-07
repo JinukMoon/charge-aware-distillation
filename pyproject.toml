@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chargedistill"
+version = "0.1.0"
+description = "Charge-aware distillation of machine-learning interatomic potentials: energy, forces and per-atom charges"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jinuk Moon" }, { name = "Jeong Woo Han" }]
+keywords = ["machine-learning-interatomic-potential", "knowledge-distillation",
+            "atomic-charge", "molecular-dynamics", "charge-equilibration"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy<2",
+    "torch>=2.0",
+    "ase>=3.22",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+teacher = ["matgl>=1.2"]          # QET teacher (run in an env with a matgl backend)
+dev = ["pytest>=7", "matplotlib>=3.6"]
+
+[project.scripts]
+chargedistill = "chargedistill.cli:main"
+
+[project.urls]
+Repository = "https://github.com/JinukMoon/charge-aware-distillation"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,20 @@
+# Tested CPU environment for chargedistill and the QET teacher.
+name: chargedistill
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cpu
+      - torch==2.3.0
+      - numpy<2
+      - ase==3.28.0
+      - pyyaml==6.0.3
+      - matgl==4.0.1          # teacher extra: QET-PES-MatQ (4.0.3 gives the same labels)
+      - torch-geometric==2.8.0
+      - pytorch-lightning==2.6.5
+      - pytest==9.0.3
+
+# Then, from the repository root:
+#   pip install -e ".[teacher,dev]"
