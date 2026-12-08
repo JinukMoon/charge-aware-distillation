@@ -1,10 +1,11 @@
-"""Export a trained NN-MTP student to the ``NNMTP1`` binary read by the C++
-``pair_nnmtp`` LAMMPS pair style.
+"""Export a trained NN-MTP student to the binary files read by the C++ LAMMPS
+pair styles.
 
-Note: this exports the energy/force model (the proven format). Exporting the
-charge head (per-atom charge readout, and the Qeq global reduction) is required
-only for charge-resolved MD and is a deliberate TODO for the deployment phase;
-single-point charge reproduction runs entirely in PyTorch and needs no export.
+``export_v2`` (used by ``chargedistill export``) writes the ``NNMTP2`` format read
+by ``pair_style nnmtp2``: the energy/force model together with the charge head
+(local readout or Qeq), so LAMMPS writes every atom's charge at every step. The
+format is described in ``docs/MODEL_BIN_FORMAT.md``. ``export_v1`` writes the
+older energy/force-only ``NNMTP1`` format and is kept for backward compatibility.
 """
 from __future__ import annotations
 
