@@ -1,5 +1,7 @@
 # chargedistill
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24976434.svg)](https://doi.org/10.5281/zenodo.24976434)
+
 Charge-aware distillation of machine learning interatomic potentials.
 
 `chargedistill` trains a fast student potential that reproduces a charge-aware foundation potential

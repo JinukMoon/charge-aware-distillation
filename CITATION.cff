@@ -13,6 +13,7 @@ authors:
     affiliation: "Department of Materials Science and Engineering, Research Institute of Advanced Materials, Seoul National University, Seoul 08826, Republic of Korea"
     email: jwhan98@snu.ac.kr
 version: 0.1.0
+doi: 10.5281/zenodo.24976434
 license: MIT
 repository-code: "https://github.com/JinukMoon/charge-aware-distillation"
 keywords:
